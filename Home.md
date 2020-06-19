@@ -1,4 +1,4 @@
-![](https://github.com/anmisha25/bdpicp4/blob/master/SS1.PNG)
+![](https://github.com/anmisha25/bdpicp4/blob/master/SS6.PNG)![](https://github.com/anmisha25/bdpicp4/blob/master/SS1.PNG)
 ![](https://github.com/anmisha25/bdpicp4/blob/master/ss2.PNG)
 ![](https://github.com/anmisha25/bdpicp4/blob/master/SS3.PNG)
 ![](https://github.com/anmisha25/bdpicp4/blob/master/SS4.PNG)
